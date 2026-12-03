@@ -429,7 +429,7 @@ These are honest trade-offs, not bugs. Most are appropriate for a portfolio-scal
 
 **Aditya** — built as a personal project to solve a real family business problem, grown into a full-stack portfolio piece.
 
-- GitHub: [vanshiiii11](https://github.com/aditya1860)
+- GitHub: [aditya1860](https://github.com/aditya1860)
 - LinkedIn: [https://www.linkedin.com/in/aditya-joshi-a59331228/]
 
 ---
