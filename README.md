@@ -351,8 +351,8 @@ NODE_ENV=production
 ```
 
 > [!WARNING]
-> **`FRONTEND_URL` — no trailing slash.** `https://myapp.vercel.app` works.
-> `https://myapp.vercel.app/` (with slash) will cause CORS to silently fail on every
+> **`FRONTEND_URL` — no trailing slash.** `https://frontend-ten-omega-10.vercel.app` works.
+> `https://frontend-ten-omega-10.vercel.app/` (with slash) will cause CORS to silently fail on every
 > request.
 
 > [!WARNING]
@@ -361,15 +361,15 @@ NODE_ENV=production
 
 > [!IMPORTANT]
 > **Razorpay Webhook URL** must point to your live Render backend, not ngrok:
-> `https://YOUR-BACKEND.onrender.com/api/payments/webhook`
+> `https://hisaab-360-1.onrender.com`
 > Configure this in Razorpay Dashboard → Settings → Webhooks.
 
 ### Cross-wiring after both are deployed
 
 1. Deploy backend to Render → copy the Render URL
-2. Set `VITE_API_BASE_URL=https://YOUR-BACKEND.onrender.com/api` in Vercel env vars
+2. Set `VITE_API_BASE_URL=[https: https://hisaab-360-1.onrender.com` in Vercel env vars
 3. Deploy frontend to Vercel → copy the Vercel URL
-4. Set `FRONTEND_URL=https://YOUR-APP.vercel.app` in Render env vars → triggers redeploy
+4. Set `FRONTEND_URL= https://frontend-ten-omega-10.vercel.app` in Render env vars → triggers redeploy
 5. Update Razorpay webhook URL from ngrok to the live Render URL
 
 ---
@@ -410,10 +410,6 @@ These are honest trade-offs, not bugs. Most are appropriate for a portfolio-scal
 - Cash/Cheque offline payment verification workflow
 
 ---
-
-## Screenshots
-
-> *(Add these after first deployment — take screenshots on the live Vercel URL, not localhost)*
 
 | Screen | Placeholder |
 |--------|------------|
